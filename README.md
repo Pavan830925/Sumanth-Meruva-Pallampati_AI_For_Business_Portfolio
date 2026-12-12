@@ -45,4 +45,8 @@ I used Generative AI tools, including ChatGPT, as a learning assistant throughou
 6. **Project 6 – Chapter 10: Artificial Neural Networks**<br>
 7. **Project 7 – Chapter 16: Natural Language Processing**<br>
 
-https://drive.google.com/drive/folders/1Nx8cmm2AUz5xdT9q8V1Cm-vnkoFVAi4z?usp=sharing
+## Link to the Project Notebooks<br>
+
+[Click here to access all project notebooks on Google Drive]
+(https://drive.google.com/drive/folders/1Nx8cmm2AUz5xdT9q8V1Cm-vnkoFVAi4z?usp=sharing)<br>
+
